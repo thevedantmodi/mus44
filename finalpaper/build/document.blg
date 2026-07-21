@@ -1,0 +1,9 @@
+[0] Config.pm:308> INFO - This is Biber 2.20
+[0] Config.pm:311> INFO - Logfile is 'build/document.blg'
+[34] biber-darwin:340> INFO - === Fri Dec 12, 2025, 20:40:33
+[42] Biber.pm:420> INFO - Reading 'build/document.bcf'
+[89] Biber.pm:994> INFO - Found 0 citekeys in bib section 0
+[96] bbl.pm:676> INFO - Writing 'build/document.bbl' with encoding 'UTF-8'
+[96] bbl.pm:779> INFO - Output to build/document.bbl
+[97] Biber.pm:131> WARN - The file 'build/document.bcf' does not contain any citations!
+[97] Biber.pm:133> INFO - WARNINGS: 1
